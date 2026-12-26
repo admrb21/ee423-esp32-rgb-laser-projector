@@ -1,0 +1,20 @@
+# Arduino / Build artıkları
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.tmp
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+
+# İşletim Sistemi
+.DS_Store
+Thumbs.db
+desktop.ini
